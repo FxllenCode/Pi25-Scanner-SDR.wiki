@@ -106,7 +106,26 @@ For the entirety of this project, I am going to use the hypthetical that I prima
 
 Radio Reference's Database is run entirely by local volunteers who have set up their own scanners just like this one (and once you set yours up, you can contribute, too!). They have a great tool for searching. 
 
-Let's start by going to [Radio Reference's Database](https://www.radioreference.com/db/browse/).
+Let's start by going to [Radio Reference's Database](https://www.radioreference.com/db/browse/):
 
+https://www.radioreference.com/db/browse/
 
 ![Map of the United States with colors](https://github.com/FxllenCode/Pi25-Scanner-SDR/blob/main/images/firefox_9dMPT0Mu1v.png)
+
+On this page, we can see a map of the United States. Click the state you are interested in:
+
+![Map of North Carolina with colors](https://github.com/FxllenCode/Pi25-Scanner-SDR/blob/main/images/firefox_cAGQJy12z4.png)
+
+Then, choose the county you are interested in:
+
+![Map of North Carolina with Wake County Highlighted](https://github.com/FxllenCode/Pi25-Scanner-SDR/blob/main/images/firefox_rePEfY5Q9B.png)
+
+Once you are on this page, you can scroll down to view known frequencies for that county. However, in this case, we are more interested in the difference Trunked Systems in the area. Under the Entity table, click on "Trunk Systems" for your county. Note that the highlighted systems are ones that were just recently updated - but does not necessarily mean the intended system. 
+
+![Map of North Carolina with Wake County Highlighted](https://github.com/FxllenCode/Pi25-Scanner-SDR/blob/main/images/firefox_RmLeiadWDw.png)
+
+This page shows all of the nearby trunked systems. You may need to click through all of them to find the ones that include your agencies that you wish to listen to. In this example, we are going to be interested in listening to two systems, the [Cary/Wake P25](https://www.radioreference.com/db/sid/7976) system and [North Carolina VIPER](https://www.radioreference.com/db/sid/7118) system. 
+
+Start with your primary system of intrest. In this case, we are going to start with the Cary/Wake P25 system. Look under the "Sities and Frequencies" section:
+
+![Sites and Frequencies for Cary/Wake P25](https://github.com/FxllenCode/Pi25-Scanner-SDR/blob/main/images/firefox_1uaOQVhhGU.png)
